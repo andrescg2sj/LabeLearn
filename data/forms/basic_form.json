@@ -1,0 +1,7 @@
+{
+    "title": "Formulario básico",
+    "description": "",
+    "fields": [{"field_id": "errors", "type": "radio", "label": "Errores", "options": ["No se observan errores", "Errores observados"]},
+            {"field_id": "comments", "type": "textarea", "label": "Comentarios"}],
+    "defaults": {"errors":0, "comments": ""}
+}

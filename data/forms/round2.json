@@ -1,0 +1,20 @@
+{
+    "title": "Revisión básica de un ejercicio",
+    "description": "Revisar características básicas de un ejercicio, y errores comunes.",
+    "fields": [
+            {"field_id": "difficulty", "type": "radio", "label": "Dificultad<br>(fácil=la mayoría del alumnado acertaría,<br>difícil=la mayoría del alumnado fallaría)", "options": ["Fácil", "Medio", "Difícil"]},
+            {"field_id": "tags", "type": "textfield", "label": "Etiquetas<br>(Etiquetas posibles: variables, tipos, strings, operaciones, <br>listas, entrada_salida, condicionales, bucles, funciones)<br>"},
+            {"field_id": "confusing-ambiguous", "type": "checkbox", "label": "El enunciado es ambiguo o confuso."},
+            {"field_id": "missing-element-in-stem", "type": "checkbox", "label": "Falta algún elemento en el enunciado."},
+            {"field_id": "distractor-valid", "type": "checkbox", "label": "Hay algún distractor que sería una respuesta correcta."},
+            {"field_id": "too-much-info", "type": "checkbox", "label": "El enunciado facilita el ejercicio dando demasiada información."},
+            {"field_id": "not-programming", "type": "checkbox", "label": "La pregunta se puede responder sin conocimientos de programación."},
+            {"field_id": "wrong-proposed", "type": "checkbox", "label": "La respuesta propuesta es incorrecta."},
+            {"field_id": "implausible-dist", "type": "checkbox", "label": "Resulta obvio que los distractores son incorrectos."},
+            {"field_id": "other-errors", "type": "checkbox", "label": "El ejercicio contiene otro tipo errores no mencionados anteriormente."},
+            {"field_id": "comments", "type": "textarea", "label": "Otros comentarios"}
+
+        ],
+    "defaults": {"errors":0, "difficulty": 0, "comments": ""}
+
+}

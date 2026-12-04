@@ -1,0 +1,17 @@
+{
+    "title": "Revisión básica y errores comunes",
+    "description": "Revisar características básicas de un ejercicio, y errores comunes.",
+    "fields": [
+            {"field_id": "errors", "type": "radio", "label": "Errores", "options": ["No se observan errores", "Errores observados"]},
+            {"field_id": "difficulty", "type": "radio", "label": "Dificultad", "options": ["Fácil", "Medio", "Difícil"]},
+            {"field_id": "tags", "type": "textfield", "label": "Etiquetas"},
+            {"field_id": "comments", "type": "textarea", "label": "Comentarios"},
+            {"field_id": "confusing-ambiguous", "type": "checkbox", "label": "El enunciado es ambiguo o confuso"},
+            {"field_id": "missing-element-in-stem", "type": "checkbox", "label": "Falta algún elemento en el enunciado"},
+            {"field_id": "distractor-valid", "type": "checkbox", "label": "Hay algún distractor que sería una respuesta correcta"},
+            {"field_id": "already-given", "type": "checkbox", "label": "Lo que se pide está ya presente en el enuncido."},
+            {"field_id": "not-programming", "type": "checkbox", "label": "La pregunta no evalúa un concepto de programación."}
+        ],
+    "defaults": {"errors":0, "difficulty": 0, "comments": ""}
+
+}

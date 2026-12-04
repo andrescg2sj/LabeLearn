@@ -1,0 +1,72 @@
+{
+    "title": "Revisión de elementos específicos",
+    "description": "Segunda parte de la rúbrica para la ronda 3",
+    "fields": [
+            {"field_id": "enough-info", "type": "radio", "label": "¿Provee la pregunta suficiente información para llegar a una respuesta?", 
+            "options": ["Si, provee suficiente información.", 
+                        "No, no provee suficiente información.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "correct-answer", "type": "radio", "label": "¿Hay una respuesta correcta entre las opciones?¿Es la respuesta marcada como 'correcta' realmente correcta?", 
+            "options": ["Si, hay una respuesta correcta y está marcada como 'correcta'.", 
+                        "Hay una respuesta correcta, pero no está marcada como 'correcta'.",
+                        "Hay múltiples respuestas correctas.",
+                        "No, no hay ninguna respuesta correcta.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "distinct-options", "type": "radio", "label": "¿Son las opciones distintas unas de otras, asegurando que son elecciones únicas?", 
+            "options": ["Sí, son completamente únicas entre ellas.", 
+                        "Algunas eleciones son únicas, algunas son demasiado similares.",
+                        "No, todas son demasiado similares, haciendo de ellas opciones repetidas.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "obviously-wrong", "type": "radio", "label": "¿Está libre la pregunta de opciones obviamente erróneas?", 
+            "options": ["Sí, no hay opciones obviamente erróneas.", 
+                        "Sí, sin embargo las opciones dan a entender la respuesta correcta.",
+                        "No, hay (una o más) opciones obviamente erróneas.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "code-correctness", "type": "radio", "label": "Si hay código presente en la pregunta o en la respuesta correcta, ¿es correcto sintáctica y lógicamente?", 
+            "options": ["Sí, es sintácticamente y lógicamente correcto.", 
+                        "Hay incidencias menores lógicas/sintácticas.",
+                        "No, el código es incomprensible.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "appropriateness", "type": "radio", "label": "¿Es esta pregunta apropiada para la prueba de la primera evaluación de la asignatura de programación de primero?", 
+            "options": ["Sí, es apropiada.", 
+                        "Hay algunos elementos que quedan fuera del nivel o del temario.",
+                        "La pregunta no es apropiada teniendo en cuenta el nivel o los contenidos impartidos."
+                    ]
+            },
+            {"field_id": "clarity", "type": "radio", "label": "¿Se entiende claramente la pregunta?", 
+            "options": ["Sí, es clara y se entiende sin ambigüedades.", 
+                        "Hay algunos aspectos de la pregunta que pueden dar lugar a confusión.",
+                        "La pregunta es muy ambigua o difícil de entender."
+                    ]
+            },
+            {"field_id": "difficulty", "type": "radio", "label": "¿Cuál es la dificultad de este ejercicio?", 
+            "options": ["Muy fácil.", 
+                        "Fácil.",
+                        "Intermedio.",
+                        "Difícil.",
+                        "Muy difícil."
+                    ]
+            },
+            {"field_id": "quality", "type": "radio", "label": "¿Cómo calificarías la calidad de esta pregunta?", 
+            "options": ["Muy baja.", 
+                        "Baja.",
+                        "Media.",
+                        "Alta.",
+                        "Muy alta."
+                    ]
+            },
+            {"field_id": "comments", "type": "textarea", "label": "Otros comentarios"}
+
+        ],
+    "defaults": {"errors":0, "difficulty": 0, "comments": ""}
+}

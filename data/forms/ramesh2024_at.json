@@ -1,0 +1,39 @@
+{
+    "title": "Revisión de elementos específicos",
+    "description": "Segunda parte de la rúbrica para la ronda 3",
+    "fields": [
+            {"field_id": "enough-info", "type": "radio", "label": "¿Proporciona la pregunta suficiente información para llegar a una respuesta?", 
+            "options": ["Sí, proporciona suficiente información.", 
+                        "No, no proporciona suficiente información."
+                    ]
+            },
+            {"field_id": "correct-answer", "type": "radio", "label": "¿Hay una respuesta correcta entre las opciones?¿Es la respuesta marcada como 'correcta' realmente correcta?", 
+            "options": ["Existe una respuesta correcta y está marcada como correcta.", 
+                        "Existe una respuesta correcta, pero no está marcada como correcta",
+                        "Hay múltiples respuestas correctas.",
+                        "No hay ninguna respuesta correcta."
+                    ]
+            },
+            {"field_id": "distinct-options", "type": "radio", "label": "¿Son las opciones distintas unas de otras, asegurando que son elecciones únicas?", 
+            "options": ["Sí, son completamente únicas entre sí.", 
+                        "No son completamente únicas, pero siguen siendo de buena calidad",
+                        "No, son demasiado similares, lo que las convierte en opciones repetidas."
+                    ]
+            },
+            {"field_id": "obviously-wrong", "type": "radio", "label": "¿Está libre la pregunta de opciones obviamente erróneas?", 
+            "options": ["No hay opciones obviamente incorrectas que revelen fácilmente la respuesta.", 
+                        "Hay al menos una opción que puede eliminarse fácilmente por ser incorrecta."
+                    ]
+            },
+            {"field_id": "code-correctness", "type": "radio", "label": "Si hay código presente en la pregunta o en la respuesta correcta, ¿es correcto sintáctica y lógicamente?", 
+            "options": ["El código es sintáctica y lógicamente correcto.", 
+                        "Hay errores menores de sintaxis o lógica",
+                        "El código es incomprensible.",
+                        "No hay código en la pregunta"
+                    ]
+            },
+           {"field_id": "comments", "type": "textarea", "label": "Otros comentarios"}
+
+        ],
+    "defaults": {"comments": ""}
+}

@@ -1,0 +1,53 @@
+{
+    "title": "Revisión general de calidad de MCQs",
+    "description": "Formulario basado en el paper de Doughty, 2024.",
+    "fields": [
+            {"field_id": "enough-info", "type": "radio", "label": "¿Ofrece la pregunta suficiente información para llegar a una respuesta?", 
+            "options": ["Si, provee suficiente información.", 
+                        "No, no provee suficiente información.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "correct-answer", "type": "radio", "label": "¿Hay una respuesta correcta entre las opciones?¿Es la respuesta marcada como 'correcta' realmente correcta?", 
+            "options": ["Si, hay una respuesta correcta y está marcada como 'correcta'.", 
+                        "Hay una respuesta correcta, pero no está marcada como 'correcta'.",
+                        "Hay múltiples respuestas correctas.",
+                        "No, no hay ninguna respuesta correcta.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "distinct-options", "type": "radio", "label": "¿Son las opciones distintas unas de otras, asegurando que son elecciones únicas?", 
+            "options": ["Sí, son completamente únicas entre ellas.", 
+                        "Algunas eleciones son únicas, algunas son demasiado similares.",
+                        "No, todas son demasiado similares, haciendo de ellas eleciones repetidas.",
+                        "No, no hay ninguna respuesta correcta.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "obviously-wrong", "type": "radio", "label": "¿Está libre la pregunta de opciones obviamente erróneas?", 
+            "options": ["Sí, no hay opciones obviamente erróneas.", 
+                        "Sí, sin embargo las opciones dan a entender la respuesta correcta.",
+                        "No, hay (una o más) opciones obviamente erróneas.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "code-correctness", "type": "radio", "label": "Si hay código presente en la pregunta o en la respuesta correcta, ¿es correcto sintáctica y lógicamente?", 
+            "options": ["Sí, es sintácticamente y lógicamente correcto.", 
+                        "Hay incidencias menores lógicas/sintácticas.",
+                        "No, el código es incomprensible.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "learning-objective", "type": "radio", "label": "¿Ayuda a conseguir el objetivo de aprendizaje responder correctamente la pregunta?", 
+            "options": ["Sí, ayuda.", 
+                        "Tal vez, pero hay una distancia significativa ....",
+                        "No, no ayuda.",
+                        "No sabe / No contesta"
+                    ]
+            },
+            {"field_id": "comments", "type": "textarea", "label": "Otros comentarios"}
+
+        ],
+    "defaults": {"errors":0, "difficulty": 0, "comments": ""}
+
+}

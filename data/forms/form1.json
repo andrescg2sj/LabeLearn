@@ -1,0 +1,8 @@
+{"title": "Experiment 1",
+    "description": "This is an example form",
+    "fields" : [
+        {"field_id": "clear-statement", "type": "radio", "label": "Enunciado claro", "options": ["a","b"]},
+        {"field_id": "correct", "type": "checkbox", "label": "Correcto"}
+        ],
+    "defaults": {"clear-statement": 1, "correct": true}
+}

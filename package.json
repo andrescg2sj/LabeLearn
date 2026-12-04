@@ -1,0 +1,8 @@
+{
+    "version": "0.3.20",
+    "required": ["cherrypy", "deprecation", "unidecode"],
+    "exclude": ["*.log", "venv", "out", "*~", "test.conf", "quicktest.py"],
+    "include": ["*.py","res"],
+    "test": ["test.conf"],
+    "unittest" : "unittest"
+}
